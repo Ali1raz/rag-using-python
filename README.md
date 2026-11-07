@@ -6,6 +6,16 @@
 uv run rag
 ```
 
+## Jupyter notebooks
+
+Install the project environment, including the development dependencies:
+
+```bash
+uv sync
+```
+
+In VS Code, open a `.ipynb` file and select the project's `.venv` Python environment as its kernel.
+
 ## Formatting
 
 ```bash
