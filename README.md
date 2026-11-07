@@ -16,6 +16,18 @@ uv sync
 
 In VS Code, open a `.ipynb` file and select the project's `.venv` Python environment as its kernel.
 
+## Download the latest Qdrant image from Dockerhub:
+
+```bash
+docker pull qdrant/qdrant
+```
+
+Then, run the service:
+
+```bash
+docker run -p 6333:6333 -p 6334:6334 -v "$(pwd)/qdrant_storage:/qdrant/storage:z" qdrant/qdrant
+```
+
 ## Formatting
 
 ```bash

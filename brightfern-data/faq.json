@@ -1,0 +1,66 @@
+{
+  "company": "Brightfern Labs",
+  "last_updated": "2026-10-15",
+  "faqs": [
+    {
+      "id": 1,
+      "category": "Orders",
+      "question": "How long does shipping take?",
+      "answer": "Orders within the US ship in 1 business day and arrive in 3 to 5 business days. Canada takes 5 to 8 business days. UK and EU orders ship from Rotterdam and arrive in 4 to 7 business days."
+    },
+    {
+      "id": 2,
+      "category": "Orders",
+      "question": "Is shipping free?",
+      "answer": "Shipping is free on orders over 75 USD in the US and Canada, and over 90 EUR in Europe. Brightfern Plus members always ship free."
+    },
+    {
+      "id": 3,
+      "category": "Returns",
+      "question": "What is your return policy?",
+      "answer": "You can return any device within 45 days of delivery for a full refund, even if you have used it. Seed pods and NutriDrop can be returned only if unopened."
+    },
+    {
+      "id": 4,
+      "category": "Warranty",
+      "question": "How long is the warranty?",
+      "answer": "Sprout One, Sprout Mini, Fernlight and the Hub have a 2-year warranty. Sprout Max has a 3-year warranty. The warranty covers defects but not damage from drops or water immersion of the base."
+    },
+    {
+      "id": 5,
+      "category": "Growing",
+      "question": "How long until I can harvest?",
+      "answer": "Leafy greens such as lettuce and arugula are ready in about 4 weeks. Basil is ready in 3 to 4 weeks. Parsley takes up to 6 weeks."
+    },
+    {
+      "id": 6,
+      "category": "Growing",
+      "question": "How often should I add NutriDrop?",
+      "answer": "Add 5 ml of NutriDrop each time you refill the water reservoir, usually every 10 to 14 days. A bottle lasts about 8 weeks."
+    },
+    {
+      "id": 7,
+      "category": "Troubleshooting",
+      "question": "My light will not turn on. What should I do?",
+      "answer": "Check that the power adapter is fully inserted. Hold the power button for 10 seconds to reset the timer. If it still fails, contact support with your serial number found on the underside of the base."
+    },
+    {
+      "id": 8,
+      "category": "App",
+      "question": "Which phones does the Brightfern app support?",
+      "answer": "The app supports iOS 16 and later and Android 11 and later. The Hub connects only to 2.4 GHz Wi-Fi networks."
+    },
+    {
+      "id": 9,
+      "category": "Subscription",
+      "question": "How do I cancel Brightfern Plus?",
+      "answer": "Open the app, go to Account, then Subscription, and tap Cancel. You keep your benefits until the end of the billing period. There are no cancellation fees."
+    },
+    {
+      "id": 10,
+      "category": "Sustainability",
+      "question": "Can I recycle my old Sprout device?",
+      "answer": "Yes. Request a free prepaid return label at brightfernlabs.example/recycle. We refurbish working units and recycle the rest."
+    }
+  ]
+}

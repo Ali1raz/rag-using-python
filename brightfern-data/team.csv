@@ -1,0 +1,11 @@
+employee_id,name,title,department,location,start_year
+E001,Maya Okafor,Chief Executive Officer,Executive,Portland,2018
+E002,Tomas Brandt,Chief Technology Officer,Engineering,Portland,2018
+E014,Priya Raman,VP of Product,Product,Portland,2020
+E022,Lucas Ferreira,Head of Operations,Operations,Reno,2020
+E031,Hannah Weiss,Director of Customer Support,Support,Portland,2021
+E047,Daniel Osei,Lead Botanist,Research,Portland,2021
+E058,Sofia Marchetti,Head of European Sales,Sales,Rotterdam,2024
+E063,Ethan Cho,Senior Firmware Engineer,Engineering,Remote,2022
+E071,Grace Lindqvist,Chief Financial Officer,Finance,Portland,2023
+E079,Omar Haddad,Sustainability Manager,Operations,Rotterdam,2025

@@ -1,0 +1,10 @@
+sku,name,category,price_usd,launch_year,capacity_pods,power_watts,warranty_years,description
+BF-S1,Sprout One,Starter Garden,129.00,2019,6,24,2,Compact 6-pod garden for herbs and small greens with automatic light timer
+BF-SM,Sprout Mini,Starter Garden,79.00,2026,3,12,2,Desk-sized 3-pod garden ideal for basil and mint with USB-C power
+BF-SX,Sprout Max,Large Garden,299.00,2023,12,55,3,12-pod garden with auto-watering reservoir and app-controlled lighting
+BF-FL,Fernlight Panel,Accessory,89.00,2023,0,40,2,Full-spectrum LED panel that clips onto shelves and extends any garden
+BF-ND,NutriDrop 3-Pack,Consumable,24.00,2021,0,0,0,Three bottles of plant nutrient concentrate; each lasts about 8 weeks
+BF-HB,Brightfern Hub,Smart Home,59.00,2026,0,5,2,Wi-Fi hub that connects up to 10 devices and sends plant health alerts
+BF-PC,Seed Pod Pack (Salad),Consumable,18.00,2020,6,0,0,Six pre-seeded pods with lettuce and arugula varieties; ready in 4 weeks
+BF-PH,Seed Pod Pack (Herbs),Consumable,18.00,2020,6,0,0,Six pre-seeded pods with basil and parsley and cilantro varieties
+BF-PL,Brightfern Plus,Subscription,6.00,2025,0,0,0,Monthly plan: free pod pack every 2 months and 10 percent off all accessories and priority support
