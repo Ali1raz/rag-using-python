@@ -48,7 +48,9 @@ def build_index(file_bytes: bytes):
     if not chunks:
         return None, len(docs), 0  # likely a scanned PDF with no text layer
 
-    store = InMemoryVectorStore.from_documents(documents=chunks, embedding=get_embeddings())
+    store = InMemoryVectorStore.from_documents(
+        documents=chunks, embedding=get_embeddings()
+    )
     return store, len(docs), len(chunks)
 
 
@@ -73,7 +75,9 @@ def render_sources(docs):
         for d in docs:
             page = d.metadata.get("page", 0) + 1
             st.markdown(f"**Page {page}**")
-            st.caption(d.page_content[:300] + ("..." if len(d.page_content) > 300 else ""))
+            st.caption(
+                d.page_content[:300] + ("..." if len(d.page_content) > 300 else "")
+            )
 
 
 # ---------- UI ----------
