@@ -2,8 +2,12 @@
 
 ## Run using
 
+### Agent Rag
+
+upload your pdf and ask questions about that.
+
 ```bash
-uv run rag
+streamlit run rag/app.py
 ```
 
 ## Jupyter notebooks
